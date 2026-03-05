@@ -1,6 +1,6 @@
 # Hello World, I'm Faith 👋
 
-**Frontend Developer | Aspiring Full Stack Engineer**
+**Full Stack Software Engineer**
 
 I'm passionate about building beautiful, responsive web experiences. Currently expanding my skills into full stack development with a focus on clean code and user-centered design.
 
