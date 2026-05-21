@@ -1,4 +1,4 @@
-# Hello World, I'm Faith 👋
+# Hello World, I'm Faith 
 
 **Full Stack Software Engineer**
 
